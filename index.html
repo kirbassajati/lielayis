@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Wedding Tetehku</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <audio id="bgm" loop>
+        <source src="ini abadi.mpeg" type="audio/mpeg">
+    </audio>
+
+    <!-- HALAMAN PEMBUKA -->
+    <section class="page active" id="welcomePage">
+        <h1>💍 Happy Wedding Tetehku</h1>
+        <p>Klik di mana saja untuk membuka</p>
+    </section>
+
+    <!-- HALAMAN AMPLOP -->
+    <section class="page" id="page1">
+        <h1>For My Teteh 💗</h1>
+        <p>Klik amplopnya yaa</p>
+
+        <div class="envelope" id="envelope">
+            <div class="paper" id="paper">
+                Selamat menempuh hidupmu yang baru, teteh 🤍
+            </div>
+
+            <div class="flap"></div>
+            <div class="heart">❤</div>
+        </div>
+
+        <button id="nextPaperBtn">Kertas Selanjutnya</button>
+        <button id="goDislikeBtn">Tutup Amplop & Lanjut</button>
+    </section>
+
+    <!-- HALAMAN LIST -->
+    <section class="page" id="page2">
+        <div class="card">
+            <h1>Hal yang Teteh Nggak Suka Dari Ayis</h1>
+
+            <div class="reason">💗 Menyakiti diri sendiri</div>
+            <div class="reason">💗 Lupa makan</div>
+            <div class="reason">💗 Nunda tugas</div>
+            <div class="reason">💗 Keras kepala</div>
+            <div class="reason">💗 Begadang</div>
+
+            <button id="goKesanBtn">Next →</button>
+        </div>
+    </section>
+
+    <!-- HALAMAN KESAN -->
+    <section class="page" id="page3">
+        <div class="letter-page">
+            <h2>Halo Teteh! 🤍</h2>
+
+            <p>
+                Selamat menempuh hidupmu yang baru ya, Teh. Selamat atas pernikahanmu.
+            </p>
+
+            <p>
+                Maaf pada hari spesialmu Ayis nggak bisa datang karena masih UAS.
+                Semoga teteh sekeluarga selalu dimudahkan urusannya dan segera
+                diberi-Nya momongan, ehehee.
+            </p>
+
+            <p>
+                Teh, makasih udah datang di hidup Ayis. Makasih udah nuntun Ayis.
+                Sejak adanya teteh, Ayis merasa punya ibu, punya kakak.
+            </p>
+
+            <p>
+                Makasih udah mau direpotkan sama Ayis. Makasih udah jadi petunjuk
+                saat Ayis buta maps, terlebih saat Ayis kuliah ini.
+            </p>
+
+            <p>
+                Semoga teteh nggak pernah bosan sama yapping-nya Ayis. Dari 2022,
+                Ayis anggap teteh udah kayak kakak sendiri.
+            </p>
+
+            <p>
+                Wishing you nothing but happiness and good things in this new chapter of your life.
+            </p>
+
+            <button id="goEndBtn">Continue 🤍</button>
+        </div>
+    </section>
+
+    <!-- HALAMAN AKHIR -->
+    <section class="page" id="page4">
+        <div class="card">
+            <h1>Selamat Menempuh Hidup Baru 🤍</h1>
+
+            <p>
+                Semoga Allah selalu menjaga dan memberkahi keluarga kecil teteh.
+            </p>
+
+            <h2>Love, Ayis</h2>
+
+            <hr>
+
+            <h3>Pesan Untuk Ayis 💌</h3>
+
+            <textarea
+                id="replyText"
+                placeholder="Tulis pesan teteh untuk Ayis..."
+            ></textarea>
+
+            <button id="sendWaBtn">Kirim ke WhatsApp Ayis 🤍</button>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
